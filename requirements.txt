@@ -1,0 +1,4 @@
+requests
+rich
+minecraft-launcher-lib
+PyQt5
